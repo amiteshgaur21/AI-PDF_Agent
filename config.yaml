@@ -1,0 +1,3 @@
+ocr_lang: "en"
+output_format: "csv"
+model: "llama3"

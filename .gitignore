@@ -1,0 +1,16 @@
+# Ignore environment config
+.env
+
+# Ignore data and output files
+*.csv
+*.json
+*.pdf
+*.txt
+*.log
+
+# Optional: Ignore folders with such files (if applicable)
+**/*.csv
+**/*.json
+**/*.pdf
+**/*.txt
+**/*.log
